@@ -1,0 +1,2 @@
+# stdlib only — no third-party dependencies.
+# (Empty on purpose; the Altare Python template expects this file to exist.)
