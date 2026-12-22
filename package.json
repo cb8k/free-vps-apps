@@ -1,0 +1,1 @@
+{"description":"Tiny status board for the free VPS tiers claimed 2026-12-22 (Weeny / Cloady / Altare). Zero dependencies, Node stdlib only.","engines":{"node":">=20"},"name":"vps-status","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
